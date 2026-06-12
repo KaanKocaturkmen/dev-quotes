@@ -8,7 +8,6 @@ export default function FavoritesPage() {
 
   useEffect(() => {
     const saved = localStorage.getItem("favorites");
-
     if (saved) {
       setFavorites(JSON.parse(saved));
     }
